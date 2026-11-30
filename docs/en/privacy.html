@@ -7,23 +7,26 @@
 </div></div>
 <main>
 <h1>Privacy Policy</h1>
-<p>Last updated: October 15, 2026. This is a courtesy translation; the German version is the legally binding text.</p>
+<p>Last updated: November 30, 2026. This is a courtesy translation; the German version is the legally binding text.</p>
 <h2>In short</h2>
-<p>NAS Player collects <strong>no personal data</strong> and sends <strong>nothing to the developer or to third parties</strong>. The app only connects to the NAS whose address you enter. There is no advertising, no tracking, no analytics, and no third-party libraries.</p>
+<p>NAS Player collects <strong>no personal data</strong> and sends <strong>nothing to the developer</strong>. The app only connects to the NAS whose address you enter. Only if you use <strong>QuickConnect</strong> does it send a request to Synology for this (section 3). There is no advertising, no tracking, no analytics, and no third-party libraries.</p>
 <h2>1. Controller</h2>
 <p>Dominik Kunze<br>Straßburger Str. 6<br>10405 Berlin, Germany<br>Phone: <a href="tel:+4915678518844">+49 1567 8518844</a><br>Email: <a href="mailto:mobile_bumbles_6z@icloud.com">mobile_bumbles_6z@icloud.com</a></p>
 <h2>2. What the app stores on your iPhone</h2>
 <p>Everything stays on your device:</p>
 <ul>
 <li><strong>Connection data:</strong> the address and user name of your NAS in the app settings; the <strong>password in the iPhone keychain</strong>.</li>
+<li><strong>QuickConnect</strong> (only if you use it): the route to your NAS found last (names and ports) and an identifier by which the app recognizes your NAS.</li>
 <li><strong>Library list:</strong> title, artist, album, genre, and file size of your music, which the app fetches from your NAS so you can browse it without a network.</li>
 <li><strong>Downloaded music and covers:</strong> files you download to the iPhone and cached covers. This data is excluded from iCloud and computer backups.</li>
 <li><strong>Favorites and play history</strong> (recently played, play counts) and the playback state (song, position, queue).</li>
 </ul>
 <p>This data does not leave your device. If you delete the app, it is removed (the keychain password is deleted with “Remove connection”).</p>
 <h2>3. Connection to your NAS</h2>
-<p>The app communicates only with the address you provide, encrypted via https and only with a valid certificate. Your user name and password are sent to <em>your</em> NAS to sign in, and your music and covers are fetched from there. You, or the operator of your NAS, are responsible for this connection; the developer has no access to it. The app also occasionally checks whether your NAS is reachable.</p>
+<p>The app communicates with your NAS at the address you provide (with QuickConnect, at the address it finds that way), encrypted via https and only with a valid certificate. Your user name and password are sent to <em>your</em> NAS to sign in, and your music and covers are fetched from there. You, or the operator of your NAS, are responsible for this connection; the developer has no access to it. The app also occasionally checks whether your NAS is reachable.</p>
 <p>Under iOS the app asks for access to the <strong>local network</strong> when your NAS is on your home network. It is used only for that.</p>
+<h3>QuickConnect</h3>
+<p>If you enter your QuickConnect ID instead of an address (quickconnect.to/your-ID), the app asks Synology (servers under quickconnect.to) for the route to your NAS: when you connect, and later if the known route stops answering. Synology receives your QuickConnect ID and sees your IP address and the technical details that come with any internet request. The request contains neither your user name nor your password. Before the app sends your password, it checks the certificate and the identifier of your NAS. Depending on the network, the encrypted connection (sign-in, music, and covers) runs through Synology's servers (relay). Processing by Synology is governed by <a href="https://www.synology.com/en-global/company/legal/privacy">Synology's privacy statement</a>. The developer receives no data. Without a QuickConnect ID, the app requests nothing from Synology.</p>
 <h3>Searching for your NAS</h3>
 <p>If you tap “Search for NAS on the network”, the app looks for devices in your local network (Bonjour). For each hit it requests, without any sign-in data, the public list of interfaces and reads the server certificate to suggest the address. This happens only on your iPhone and only on your local network; nothing is sent to the developer or to third parties.</p>
 <h2>4. CarPlay, Siri, and Shortcuts</h2>
