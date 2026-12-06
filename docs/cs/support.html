@@ -23,6 +23,10 @@
 <p>Ano, s CarPlay: Domů, knihovna, playlisty a nastavení. Funguje i „Hey Siri, přehraj moje oblíbené v aplikaci NAS Player“.</p>
 <h3>Jak funguje synchronizace oblíbených?</h3>
 <p>Zapneš ji v Nastavení → Oblíbené. Aplikace pak uloží soubory „Favoriten.m3u“ a „NASPlayer-Favoriten.json“ do složky „playlists“ na tvém NAS a porovnává je s iPhonem, takže oblíbené jsou stejné na všech tvých zařízeních. Předpoklad: uživatel NAS má v DSM oprávnění pro File Station a právo zápisu do sdílené složky „music“. Pokud právo zápisu dává skupina, „Pouze čtení“ u uživatele nepomůže. Když něco chybí, volba je zešedlá a uvede důvod.</p>
+<h3>Jak synchronizuji playlisty mezi zařízeními?</h3>
+<p>V Nastavení → „Vlastní playlisty“ zapni „Synchronizovat playlisty s NAS“ (ve výchozím stavu vypnuto). Aplikace pak ukládá tvoje vlastní playlisty do souboru „NASPlayer-Playlists.json“ ve složce „playlists“ na tvém NASu a porovnává ho s dalšími zařízeními; existující soubor předtím zálohuje jako „.bak“. Platí stejná oprávnění jako u synchronizace oblíbených.</p>
+<h3>Co dělá „Oblíbené vždy stahovat“?</h3>
+<p>Když je přepínač zapnutý (Nastavení), aplikace stáhne do iPhonu všechna oblíbená (skladby, alba a interprety), dokud je pod limitem úložiště místo; platí tvoje nastavení pro Wi-Fi a nabíječku. Když oblíbená položka zmizí, aplikace smaže jen soubor, který stáhla sama. Ručně stažené skladby zůstanou.</p>
 <h3>Odkud jsou texty písní a jak změním rychlost?</h3>
 <p>Texty písní pocházejí z Audio Station na tvém NAS, ne z internetu. Má-li skladba text, v přehrávači se objeví tlačítko „Text písně“. Rychlost (0,75× až 2×) lze měnit u skladeb se žánrem audiokniha nebo rozhlasová hra (a rovnocennými žánry, viz nápověda v aplikaci), také v CarPlay.</p>
 <h3>Jaké zvukové formáty aplikace přehrává?</h3>

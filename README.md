@@ -28,6 +28,7 @@ NAS Player is an iPhone and iPad app that plays your own music collection (MP3, 
 - More audio formats: FLAC, WAV, AIFF and AAC in addition to MP3 and M4A (since version 4.3)
 - Home Screen widgets (Playback, List) and a quiet format and quality line in the player (since version 4.4)
 - QuickConnect: connect with quickconnect.to/your-ID instead of an address, plus drag handles to reorder the queue and your own playlists (since version 4.5)
+- CarPlay Home with resume, shuffle favorites and playlists, "Always download favorites", playlist sync with the NAS and a Liquid Glass app icon (since version 4.6)
 - CarPlay and Siri support
 - Available in English, German, Czech, Spanish, Italian, French and Dutch
 - No ads, no tracking, no accounts. Everything stays on your iPhone or iPad.
