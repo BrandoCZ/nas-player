@@ -7,7 +7,7 @@
 </div></div>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p>Stand: 30. November 2026</p>
+<p>Stand: 6. Dezember 2026</p>
 <h2>Kurz gesagt</h2>
 <p>NAS Player erhebt <strong>keine personenbezogenen Daten</strong> und sendet <strong>nichts an den Entwickler</strong>. Die App verbindet sich nur mit dem NAS, dessen Adresse du selbst einträgst. Nur wenn du <strong>QuickConnect</strong> nutzt, fragt sie dafür bei Synology an (Abschnitt 3). Es gibt keine Werbung, kein Tracking, keine Statistik und keine fremden Programmbibliotheken.</p>
 <h2>1. Verantwortlicher</h2>
@@ -24,6 +24,7 @@
 <p>Diese Daten verlassen dein Gerät nicht. Wenn du die App löschst, werden sie entfernt (das Passwort im Schlüsselbund wird bei „Verbindung entfernen“ gelöscht).</p>
 <h2>3. Verbindung zu deinem NAS</h2>
 <p>Die App kommuniziert mit deinem NAS unter der von dir angegebenen Adresse (bei QuickConnect unter der Adresse, die sie darüber findet), verschlüsselt über https und nur mit gültigem Zertifikat. Dabei werden dein Benutzername und dein Passwort an <em>dein</em> NAS gesendet, um dich anzumelden, und deine Musik und Cover von dort abgerufen. Für diese Verbindung bist du bzw. der Betreiber deines NAS verantwortlich; der Entwickler hat darauf keinen Zugriff. Die App prüft außerdem gelegentlich, ob dein NAS erreichbar ist.</p>
+<p><strong>Dateien auf deinem NAS.</strong> Schaltest du den Abgleich der Favoriten oder der eigenen Playlists ein, legt die App dafür Dateien im Ordner „playlists“ deines NAS ab und liest sie von dort: „Favoriten.m3u“, „NASPlayer-Favoriten.json“ und „NASPlayer-Playlists.json“, dazu eine Sicherung („.bak“) einer vorhandenen Datei. Sie enthalten deine Favoriten bzw. deine selbst angelegten Playlists mit Songtiteln und Pfaden, liegen nur auf deinem NAS und werden weder an den Entwickler noch an Dritte gesendet. Beide Abgleiche sind standardmäßig aus. „Favoriten immer laden“ lädt Musik von deinem NAS auf das iPhone und sendet nichts.</p>
 <p>Die App fragt unter iOS nach dem Zugriff auf das <strong>lokale Netzwerk</strong>, wenn dein NAS im Heimnetz steht. Das wird nur dafür verwendet.</p>
 <h3>QuickConnect</h3>
 <p>Trägst du statt einer Adresse deine QuickConnect-ID ein (quickconnect.to/deine-ID), fragt die App bei Synology (Server unter quickconnect.to) nach dem Weg zu deinem NAS: beim Verbinden und später, wenn der bekannte Weg nicht mehr antwortet. Synology erhält dabei deine QuickConnect-ID und sieht deine IP-Adresse und die bei Internetanfragen üblichen technischen Angaben. Die Anfrage enthält weder Benutzername noch Passwort. Bevor die App dein Passwort sendet, prüft sie das Zertifikat und die Kennung deines NAS. Je nach Netz läuft die verschlüsselte Verbindung (Anmeldung, Musik und Cover) über Server von Synology (Relay). Für die Verarbeitung durch Synology gilt die <a href="https://www.synology.com/de-de/company/legal/privacy">Datenschutzerklärung von Synology</a>. Der Entwickler erhält dabei keine Daten. Ohne QuickConnect-ID fragt die App nichts bei Synology an.</p>
